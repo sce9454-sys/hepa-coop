@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hepa-coop-9m5b.vercel.app/sitemap.xml
